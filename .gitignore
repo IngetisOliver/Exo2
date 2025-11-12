@@ -1,0 +1,9 @@
+#ignores file config.txt
+config.txt
+
+#ignores anything in dir images/
+images/
+
+#ignores any .png file
+*.png
+ 
